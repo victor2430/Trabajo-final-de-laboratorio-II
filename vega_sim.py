@@ -20,8 +20,8 @@ os.makedirs(OUT, exist_ok=True)
 # PARAMETROS (todos los "dados" estan aca; documentarlos en el informe)
 # ----------------------------------------------------------------------------
 PAR = dict(
-    ELL=0.10,            # m, longitud de normalizacion (dato elegido)
-    V0=10.0,             # V, tension de normalizacion (dato elegido)
+    ELL=0.19,            # m, longitud de normalizacion (dato elegido)
+    V0=15.5,             # V, tension de normalizacion (dato elegido)
     XMAX=0.8, ZMAX=1.2,  # hoja: xi in [-XMAX,XMAX], zeta in [0,ZMAX]
     T=0.03,              # espesor (ancho real) de los trazos
     LEVELS=[0.0, 0.5, 1.0],        # potenciales de los 3 electrodos (en V0)
